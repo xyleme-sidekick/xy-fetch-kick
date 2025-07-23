@@ -1,0 +1,16 @@
+/*
+    These styles are only necessary for this example because we are not leveraging any UI framework.
+    When loading kicks into Sidekick, the kicks will be able to take advantage of UI components provided
+    directly by Create.
+*/
+.simple-kick-dialog {
+    position: fixed;
+    top: calc(50% - 50px);
+    left: calc(50% - 100px);
+    z-index: 10000;
+    width: 200px;
+    height: 100px;
+    background-color: #fff;
+    padding: 0 20px;
+    border: 1px solid #ccc;
+}
