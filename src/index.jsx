@@ -183,9 +183,9 @@ const SimpleKickComponent = ({onReady, xyFetch}) => {
 export const registerKicks = () => {
     return {
         kicks: [{
-            id: 'simple-kick',
-            name: 'Simple Kick',
-            description: 'This is a simple kick',
+            id: 'xy-fetch-kick',
+            name: 'xyFetch Kick',
+            description: 'This is a simple kick using xyFetch',
             position: 1000,
             component: SimpleKickComponent
         }],
